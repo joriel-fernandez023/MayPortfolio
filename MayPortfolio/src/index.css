@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --color-mist: #f4fbf6;
+  --color-line: #e2f1e7;
+  --color-ink: #04190f;
+  --color-ink-soft: #3f5f4e;
+  --color-muted: #6b8a79;
+  --color-brand-light: #34d399;
+  --color-brand: #10b981;
+  --color-brand-strong: #059669;
+  --color-brand-deep: #047857;
+  --color-mint: #d1fae5;
+
+  --shadow-soft: 0 1px 2px rgba(4, 47, 30, 0.05), 0 4px 12px rgba(4, 47, 30, 0.04);
+  --shadow-lift: 0 24px 60px -18px rgba(5, 150, 105, 0.35);
+
+  --animate-blink: blink 1s steps(1) infinite;
+  --animate-morph: morph 12s ease-in-out infinite;
+  --animate-float: float 5s ease-in-out infinite;
+  --animate-float-reverse: float 5s ease-in-out infinite reverse;
+  --animate-spin-slow: spin-slow 45s linear infinite;
+  --animate-fade-in: fade-in 0.25s ease;
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes morph {
+    0%,
+    100% {
+      border-radius: 40% 60% 55% 45% / 45% 40% 60% 55%;
+    }
+    50% {
+      border-radius: 60% 40% 45% 55% / 55% 60% 40% 45%;
+    }
+  }
+
+  @keyframes float {
+    50% {
+      transform: translateY(-8px);
+    }
+  }
+
+  @keyframes spin-slow {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6.5rem;
+  }
+
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    @apply bg-mint text-brand-deep;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}

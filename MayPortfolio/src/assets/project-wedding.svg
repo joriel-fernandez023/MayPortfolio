@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="Wedding invitation website preview">
+  <defs>
+    <linearGradient id="w-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf5" />
+      <stop offset="1" stop-color="#f6e7dd" />
+    </linearGradient>
+    <g id="sprig">
+      <path d="M0 0c20 24 30 52 28 86" fill="none" stroke="#c9a06a" stroke-width="1.8" stroke-linecap="round" />
+      <ellipse cx="17" cy="26" rx="12" ry="5" fill="#e7c9a6" transform="rotate(42 17 26)" />
+      <ellipse cx="28" cy="52" rx="12" ry="5" fill="#d9b98f" transform="rotate(72 28 52)" />
+      <ellipse cx="7" cy="45" rx="11" ry="4.5" fill="#e7c9a6" transform="rotate(-32 7 45)" />
+      <ellipse cx="26" cy="78" rx="11" ry="4.5" fill="#d9b98f" transform="rotate(24 26 78)" />
+      <circle cx="28" cy="92" r="4" fill="#c9a06a" />
+      <circle cx="-4" cy="62" r="3.5" fill="#c9a06a" />
+    </g>
+  </defs>
+
+  <rect width="900" height="560" fill="url(#w-bg)" />
+  <rect x="26" y="26" width="848" height="508" fill="none" stroke="#d9b98f" stroke-width="1.6" />
+  <rect x="38" y="38" width="824" height="484" fill="none" stroke="#e8d6c3" stroke-width="1" />
+
+  <use href="#sprig" x="66" y="66" />
+  <use href="#sprig" transform="translate(834 66) scale(-1 1)" />
+  <use href="#sprig" transform="translate(66 494) scale(1 -1)" />
+  <use href="#sprig" transform="translate(834 494) scale(-1 -1)" />
+
+  <text x="450" y="126" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="6" fill="#a67c52">THE WEDDING OF</text>
+
+  <text x="450" y="248" text-anchor="middle" font-family="'Segoe Script', 'Brush Script MT', 'Lucida Handwriting', cursive" font-size="92" fill="#8a5a3b">Ralph &amp; Janice</text>
+
+  <line x1="330" y1="282" x2="570" y2="282" stroke="#d9b98f" stroke-width="1.2" />
+  <circle cx="450" cy="282" r="3" fill="#c9a06a" />
+
+  <text x="450" y="326" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" letter-spacing="4" fill="#8a6a52">DECEMBER 28, 2026</text>
+  <text x="450" y="358" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#b08d70">4:00 PM · GARDEN CEREMONY</text>
+
+  <rect x="363" y="396" width="174" height="50" rx="25" fill="#8a5a3b" />
+  <text x="450" y="427" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3" fill="#fff7f2">RSVP NOW</text>
+</svg>
